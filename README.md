@@ -1,5 +1,7 @@
 # 🎮 Unity VFX Portfolio
 
+> ###  Unity Game Developer specializing in Gameplay Systems & Real-Time VFX
+
 This repository serves as a central portfolio of my real-time VFX work created using Unity. It includes a collection of stylized effects developed during my internship, focusing on gameplay feedback, visual clarity, and system-driven design.
 
 The work showcased here covers multiple categories of effects such as projectiles, spells, portals, teleportation, and laser-based combat systems. Each category is organized in a separate repository with detailed breakdowns and video demonstrations.
