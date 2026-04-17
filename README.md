@@ -1,6 +1,6 @@
 # 🎮 Unity VFX Portfolio
 
-> ###  Unity Game Developer specializing in Gameplay Systems & Real-Time VFX
+> Unity Game Developer focused on Gameplay Systems & Real-Time VFX
 
 This repository serves as a central portfolio of my real-time VFX work created using Unity. It includes a collection of stylized effects developed during my internship, focusing on gameplay feedback, visual clarity, and system-driven design.
 
@@ -8,18 +8,18 @@ The work showcased here covers multiple categories of effects such as projectile
 
 ---
 
-## 🎥 Showreel
+## 📂 VFX Showcase
 
-# Projectile VFX Effect 
-   https://github.com/Nimra123-bee/Projectile-VFX-Showcase/blob/main/README.md
-# Teleport VFX Effect
-   https://github.com/Nimra123-bee/Teleport_VFX_Showcase/blob/main/README.md
-# Spells VFX Effect
-   https://github.com/Nimra123-bee/Spell_VFX_Showcase/blob/main/README.md
-# Portal VFX Effect
-   https://github.com/Nimra123-bee/Portal_VFX_Showcase/blob/main/README.md
-# Laser VFX Effect
-   https://github.com/Nimra123-bee/Laser_VFX_Showcase/blob/main/README.md
+- 🎯 **Projectile VFX** → [View Repository](https://github.com/Nimra123-bee/Projectile-VFX-Showcase)  
+- 🌀 **Teleport VFX** → [View Repository](https://github.com/Nimra123-bee/Teleport_VFX_Showcase)  
+- ✨ **Spell VFX** → [View Repository](https://github.com/Nimra123-bee/Spell_VFX_Showcase)  
+- 🌌 **Portal VFX** → [View Repository](https://github.com/Nimra123-bee/Portal_VFX_Showcase)  
+- ⚡ **Laser VFX** → [View Repository](https://github.com/Nimra123-bee/Laser_VFX_Showcase)  
+
+Each repository includes:
+- Demo videos  
+- Design breakdown  
+- Technical insights  
 
 ---
 
@@ -30,21 +30,6 @@ The work showcased here covers multiple categories of effects such as projectile
 - Understanding of timing, motion, and visual feedback  
 - Integration of effects into interactive game scenarios  
 - Problem-solving across different VFX types and behaviors  
-
----
-
-## 📂 VFX Categories
-
-- ⚡ Laser Beam Effects → [Link]  
-- ✨ Spell Effects → [Link]  
-- 🌀 Teleport Effects → [Link]  
-- 🌌 Portal Effects → [Link]  
-- 🎯 Projectile Effects → [Link]  
-
-Each repository includes:
-- Demo videos  
-- Design breakdown  
-- Technical implementation details  
 
 ---
 
