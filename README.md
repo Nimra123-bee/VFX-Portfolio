@@ -22,6 +22,12 @@ Each repository includes:
 - Technical insights  
 
 ---
+## VFX Effects Published On Asset Store
+ - [Spells Effects]https://assetstore.unity.com/packages/vfx/spells-vfx-363796
+ - [Laser Beam Effects]https://assetstore.unity.com/packages/vfx/laser-beam-urp-pack-358152
+ - [Portal Effects]https://assetstore.unity.com/packages/vfx/vfx-particles-portal-vfx-urp-358348
+
+ ---
 
 ## 🧠 What This Portfolio Demonstrates
 
